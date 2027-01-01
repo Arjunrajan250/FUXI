@@ -387,17 +387,24 @@ function initFloatingBar() {
 
   function updateToggleUI(playing) {
     toggleBtn.setAttribute('aria-pressed', String(playing));
-    labelEl.textContent = playing ? 'Music On' : 'Music Off';
+    labelEl.textContent = playing ? 'Music On' : 'Play Music';
+    toggleBtn.classList.toggle('bg-kasavu-gold/15', playing);
+    toggleBtn.classList.toggle('border-kasavu-gold/60', playing);
+    iconEl.classList.toggle('bg-kasavu-green', playing);
+    iconEl.classList.toggle('text-kasavu-ivory', playing);
+    iconEl.classList.toggle('bg-kasavu-ivory', !playing);
+    iconEl.classList.toggle('text-kasavu-gold', !playing);
+
     iconEl.innerHTML = playing
-      ? `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-           <path d="M11 5L6 9H2v6h4l5 4V5z" />
-           <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
-           <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
-         </svg>`
-      : `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-           <path d="M11 5L6 9H2v6h4l5 4V5z" />
-           <line x1="23" y1="9" x2="17" y2="15" />
-           <line x1="17" y1="9" x2="23" y2="15" />
+      ? `<span class="flex items-end gap-0.5 h-3.5" aria-hidden="true">
+           <span class="eq-bar w-0.5 h-full bg-current rounded-full"></span>
+           <span class="eq-bar eq-bar-2 w-0.5 h-full bg-current rounded-full"></span>
+           <span class="eq-bar eq-bar-3 w-0.5 h-full bg-current rounded-full"></span>
+         </span>`
+      : `<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+           <path d="M9 18V5l12-2v13" />
+           <circle cx="6" cy="18" r="3" />
+           <circle cx="18" cy="16" r="3" />
          </svg>`;
   }
 
