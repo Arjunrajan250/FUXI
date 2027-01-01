@@ -1,30 +1,107 @@
 /* ==========================================================================
-   Kerala Heritage Editorial — Custom Styles
+   Kerala Heritage Editorial — Luxury Letterpress & Kasavu Styles
    ========================================================================== */
 
-/* Subtle Kasavu (gold-and-cream woven border) top accent */
+/* Handmade Kasavu / Cotton Paper Texture */
+body {
+  background-color: #FAF7F0;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(197, 155, 39, 0.08), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 85% 30%, rgba(27, 67, 50, 0.04), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 15% 75%, rgba(184, 134, 11, 0.05), transparent 70%);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Authentic Woven Kasavu Top Border (Gold Zari + Temple Green + Ivory) */
 .kasavu-top-border {
-  height: 6px;
-  background: repeating-linear-gradient(
-    90deg,
-    #B8860B 0px,
-    #B8860B 18px,
-    #FAF7F0 18px,
-    #FAF7F0 22px,
-    #1B4332 22px,
-    #1B4332 26px,
-    #FAF7F0 26px,
-    #FAF7F0 30px
-  );
-  opacity: 0.85;
+  height: 8px;
+  background:
+    linear-gradient(90deg, rgba(197, 155, 39, 0.9), rgba(184, 134, 11, 0.95), rgba(197, 155, 39, 0.9)) 0 0 / 100% 2px no-repeat,
+    repeating-linear-gradient(
+      90deg,
+      #B8860B 0px,
+      #C59B27 16px,
+      #FAF7F0 16px,
+      #FAF7F0 20px,
+      #1B4332 20px,
+      #1B4332 25px,
+      #FAF7F0 25px,
+      #FAF7F0 29px
+    ) 0 2px / 100% 6px no-repeat;
+}
+
+/* Editorial Luxury Card with Inner Hairline Frame */
+.heritage-card {
+  position: relative;
+  background: linear-gradient(165deg, rgba(250, 247, 240, 0.96), rgba(242, 236, 225, 0.88));
+  border: 1px solid rgba(184, 134, 11, 0.28);
+  box-shadow:
+    0 14px 36px -18px rgba(27, 67, 50, 0.14),
+    0 2px 8px -2px rgba(184, 134, 11, 0.08),
+    inset 0 0 0 4px rgba(250, 247, 240, 0.65),
+    inset 0 0 0 5px rgba(184, 134, 11, 0.14);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s ease;
+}
+
+.heritage-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(184, 134, 11, 0.45);
+  box-shadow:
+    0 20px 44px -18px rgba(27, 67, 50, 0.18),
+    0 4px 12px -2px rgba(184, 134, 11, 0.12),
+    inset 0 0 0 4px rgba(250, 247, 240, 0.75),
+    inset 0 0 0 5px rgba(184, 134, 11, 0.22);
+}
+
+/* Arch Portrait Frame Texture */
+.arch-placeholder-bg {
+  background:
+    radial-gradient(circle at 50% 35%, rgba(197, 155, 39, 0.16), transparent 65%),
+    linear-gradient(180deg, #F5EFE4 0%, #EBE2D2 100%);
+}
+
+/* Subtle Gold Foil Text Accent */
+.gold-foil-text {
+  background: linear-gradient(135deg, #9A6E04 0%, #C59B27 45%, #8F6504 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Nilavilakku Gentle Flame Glow */
+@keyframes flamePulse {
+  0%, 100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.nilavilakku-flame {
+  transform-origin: 32px 14px;
+  animation: flamePulse 3.2s ease-in-out infinite;
 }
 
 /* Lightweight Scroll-Reveal Animation (driven by IntersectionObserver) */
 .reveal-on-scroll {
   opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(20px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, transform;
 }
 
@@ -38,6 +115,9 @@
     opacity: 1;
     transform: none;
     transition: none;
+  }
+  .nilavilakku-flame {
+    animation: none;
   }
 }
 

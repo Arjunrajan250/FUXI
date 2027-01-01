@@ -287,7 +287,7 @@ function initRSVP() {
 
     entries.forEach((entry) => {
       const card = document.createElement('article');
-      card.className = 'bg-kasavu-cream/60 border border-kasavu-gold/25 rounded-xl p-4 sm:p-5';
+      card.className = 'heritage-card rounded-2xl p-5 sm:p-6';
 
       const header = document.createElement('div');
       header.className = 'flex items-center justify-between gap-2';

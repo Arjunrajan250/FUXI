@@ -56,20 +56,22 @@
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="bg-kasavu-ivory text-kasavu-ink font-sans antialiased selection:bg-kasavu-gold/20 selection:text-kasavu-green overflow-x-hidden">
+<body class="text-kasavu-ink font-sans antialiased selection:bg-kasavu-gold/20 selection:text-kasavu-green overflow-x-hidden">
 
   <!-- =====================================================================
-       SUBTLE KASAVU TOP BORDER ACCENT
+       AUTHENTIC WOVEN KASAVU TOP BORDER
        ===================================================================== -->
   <div class="kasavu-top-border w-full" aria-hidden="true"></div>
 
   <!-- =====================================================================
        MINIMAL STICKY NAVIGATION (MOBILE-FIRST)
        ===================================================================== -->
-  <header class="sticky top-0 z-40 bg-kasavu-ivory/90 backdrop-blur-md border-b border-kasavu-gold/15">
+  <header class="sticky top-0 z-40 bg-kasavu-ivory/88 backdrop-blur-md border-b border-kasavu-gold/20">
     <nav class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between" aria-label="Primary Navigation">
-      <a href="#hero" class="font-serif text-xl tracking-wide text-kasavu-green font-semibold">
-        A <span class="text-kasavu-gold font-normal italic">&amp;</span> R
+      <a href="#hero" class="font-serif text-xl sm:text-2xl tracking-wide text-kasavu-green font-semibold flex items-center gap-1.5">
+        <span>A</span>
+        <span class="gold-foil-text font-normal italic">&amp;</span>
+        <span>R</span>
       </a>
 
       <div class="flex items-center gap-4 sm:gap-7 text-xs sm:text-sm font-medium tracking-wide text-kasavu-slate">
@@ -78,7 +80,7 @@
         <a href="#story" class="hover:text-kasavu-green transition-colors">Gallery</a>
         <a
           href="#rsvp"
-          class="px-3.5 py-1.5 rounded-full bg-kasavu-green text-kasavu-ivory hover:bg-kasavu-green-dark transition-colors"
+          class="px-4 py-1.5 rounded-full bg-kasavu-green text-kasavu-ivory hover:bg-kasavu-green-dark transition-all shadow-sm ring-1 ring-kasavu-gold/30"
         >
           RSVP
         </a>
@@ -88,15 +90,15 @@
 
   <main>
     <!-- ===================================================================
-         1. HERO SECTION
+         1. HERO SECTION (KERALA HERITAGE EDITORIAL)
          =================================================================== -->
     <section
       id="hero"
-      class="relative min-h-[calc(100svh-3.5rem)] flex flex-col justify-between items-center px-4 sm:px-6 pt-10 pb-8 overflow-hidden"
+      class="relative min-h-[calc(100svh-3.5rem)] flex flex-col justify-between items-center px-4 sm:px-6 pt-8 sm:pt-12 pb-8 overflow-hidden"
     >
       <!-- Ambient Kerala Coconut Palm Silhouettes (Low Opacity Framing) -->
       <svg
-        class="pointer-events-none absolute -top-6 -left-10 w-56 sm:w-80 text-kasavu-green opacity-[0.055]"
+        class="pointer-events-none absolute -top-8 -left-12 w-60 sm:w-96 text-kasavu-green opacity-[0.055]"
         viewBox="0 0 240 260"
         fill="none"
         aria-hidden="true"
@@ -111,7 +113,7 @@
       </svg>
 
       <svg
-        class="pointer-events-none absolute -bottom-8 -right-10 w-56 sm:w-80 text-kasavu-green opacity-[0.055] scale-x-[-1]"
+        class="pointer-events-none absolute -bottom-10 -right-12 w-60 sm:w-96 text-kasavu-green opacity-[0.055] scale-x-[-1]"
         viewBox="0 0 240 260"
         fill="none"
         aria-hidden="true"
@@ -124,12 +126,12 @@
         <path d="M95 65 C120 75, 150 98, 168 128" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
       </svg>
 
-      <!-- Top Greeting & Nilavilakku Motif -->
+      <!-- Top Greeting & Illuminated Nilavilakku Motif -->
       <div class="text-center max-w-2xl mx-auto z-10 reveal-on-scroll">
-        <!-- Minimalist Nilavilakku (Traditional Kerala Brass Lamp) Line-Art SVG -->
-        <div class="flex justify-center mb-3">
+        <div class="flex justify-center mb-3 relative">
+          <div class="absolute top-0 w-10 h-10 rounded-full bg-kasavu-gold-light/20 blur-md" aria-hidden="true"></div>
           <svg
-            class="w-10 h-14 text-kasavu-gold"
+            class="w-11 h-16 text-kasavu-gold relative"
             viewBox="0 0 64 88"
             fill="none"
             stroke="currentColor"
@@ -138,86 +140,96 @@
             stroke-linejoin="round"
             aria-hidden="true"
           >
-            <!-- Flame -->
-            <path d="M32 6 C35 11, 36 15, 32 19 C28 15, 29 11, 32 6 Z" fill="#C59B27" fill-opacity="0.25" />
-            <!-- Top finial (Kalasham) -->
-            <path d="M32 19 L32 25" />
-            <circle cx="32" cy="27" r="2" />
-            <!-- Oil bowl (Thooku / Chirath) -->
-            <path d="M18 33 Q32 42 46 33" />
-            <path d="M18 33 Q22 30 32 30 Q42 30 46 33" />
+            <!-- Animated Flame -->
+            <path
+              class="nilavilakku-flame"
+              d="M32 5 C36 11, 36.5 16, 32 20 C27.5 16, 28 11, 32 5 Z"
+              fill="#C59B27"
+              fill-opacity="0.35"
+            />
+            <!-- Kalasham -->
+            <path d="M32 20 L32 26" />
+            <circle cx="32" cy="28" r="2" />
+            <!-- Oil bowl -->
+            <path d="M17 34 Q32 43 47 34" />
+            <path d="M17 34 Q22 31 32 31 Q42 31 47 34" />
             <!-- Stem -->
-            <path d="M32 38 L32 68" />
-            <ellipse cx="32" cy="48" rx="4" ry="1.8" />
-            <ellipse cx="32" cy="58" rx="3.2" ry="1.5" />
+            <path d="M32 39 L32 69" />
+            <ellipse cx="32" cy="49" rx="4.2" ry="1.8" />
+            <ellipse cx="32" cy="59" rx="3.4" ry="1.5" />
             <!-- Tiered Base -->
-            <path d="M22 68 Q32 64 42 68" />
-            <path d="M17 75 Q32 71 47 75" />
-            <line x1="15" y1="78" x2="49" y2="78" />
+            <path d="M21 69 Q32 65 43 69" />
+            <path d="M16 76 Q32 72 48 76" />
+            <line x1="14" y1="80" x2="50" y2="80" />
           </svg>
         </div>
 
-        <p class="font-malayalam text-sm sm:text-base text-kasavu-gold tracking-wider mb-1">
+        <p class="font-malayalam text-base sm:text-lg gold-foil-text font-medium tracking-wider mb-1.5">
           ശുഭവിവാഹം
         </p>
-        <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-kasavu-slate">
-          With the blessings of our families
+        <p class="text-[11px] sm:text-xs uppercase tracking-[0.32em] text-kasavu-slate">
+          Together with our families
         </p>
       </div>
 
-      <!-- Centerpiece: Couple Names, Date & Framed Portrait Placeholder -->
-      <div class="w-full max-w-4xl mx-auto my-6 sm:my-8 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-center z-10">
+      <!-- Centerpiece Editorial Layout -->
+      <div class="w-full max-w-5xl mx-auto my-6 sm:my-10 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center z-10">
         <!-- Editorial Typography Block -->
         <div class="md:col-span-7 text-center md:text-left reveal-on-scroll">
-          <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-medium text-kasavu-ink leading-[1.05] tracking-tight">
+          <p class="text-xs uppercase tracking-[0.26em] text-kasavu-green font-medium mb-3">
+            The Wedding Invitation Of
+          </p>
+
+          <h1 class="font-serif text-5xl sm:text-7xl lg:text-[5.25rem] font-medium text-kasavu-ink leading-[1.02] tracking-tight">
             Aishwarya
-            <span class="block sm:inline font-normal italic text-kasavu-gold text-4xl sm:text-5xl lg:text-6xl my-1 sm:mx-2">&amp;</span>
+            <span class="block sm:inline font-normal italic gold-foil-text text-4xl sm:text-6xl lg:text-7xl my-1 sm:mx-2.5">&amp;</span>
             Rebu
           </h1>
 
-          <div class="mt-5 flex items-center justify-center md:justify-start gap-3 text-kasavu-green">
-            <span class="h-px w-8 bg-kasavu-gold/60"></span>
-            <p class="font-serif text-xl sm:text-2xl tracking-wide font-medium">
+          <p class="mt-4 text-sm sm:text-base text-kasavu-slate max-w-lg mx-auto md:mx-0 leading-relaxed">
+            We joyfully invite you to bless us and celebrate the sacred beginning of our lives together in God&rsquo;s Own Country.
+          </p>
+
+          <div class="mt-6 flex items-center justify-center md:justify-start gap-3.5 text-kasavu-green">
+            <span class="h-px w-10 bg-gradient-to-r from-transparent to-kasavu-gold"></span>
+            <p class="font-serif text-xl sm:text-2xl tracking-wider font-semibold">
               March 22, 2027
             </p>
-            <span class="h-px w-8 bg-kasavu-gold/60"></span>
+            <span class="h-px w-10 bg-gradient-to-l from-transparent to-kasavu-gold"></span>
           </div>
 
-          <p class="mt-2 text-sm sm:text-base text-kasavu-slate">
+          <p class="mt-1.5 text-xs sm:text-sm tracking-wide text-kasavu-slate">
             [Venue Name, City, Kerala, India]
           </p>
 
-          <div class="mt-7 flex flex-wrap items-center justify-center md:justify-start gap-3">
+          <div class="mt-8 flex flex-wrap items-center justify-center md:justify-start gap-3.5">
             <a
               href="#rsvp"
-              class="px-6 py-3 rounded-full bg-kasavu-green text-kasavu-ivory text-xs sm:text-sm font-medium tracking-wider uppercase hover:bg-kasavu-green-dark transition-all shadow-sm"
+              class="px-7 py-3.5 rounded-full bg-kasavu-green text-kasavu-ivory text-xs sm:text-sm font-medium tracking-[0.16em] uppercase hover:bg-kasavu-green-dark transition-all shadow-md ring-1 ring-kasavu-gold/30"
             >
               Confirm Attendance
             </a>
             <a
               href="#events"
-              class="px-6 py-3 rounded-full border border-kasavu-gold/50 text-kasavu-ink text-xs sm:text-sm font-medium tracking-wider uppercase hover:bg-kasavu-cream transition-all"
+              class="px-7 py-3.5 rounded-full border border-kasavu-gold/55 bg-kasavu-ivory/70 text-kasavu-ink text-xs sm:text-sm font-medium tracking-[0.16em] uppercase hover:bg-kasavu-cream transition-all"
             >
               View Schedule
             </a>
           </div>
         </div>
 
-        <!-- Framed Couple Portrait Placeholder -->
-        <!-- TO REPLACE PHOTO: Uncomment the <img> tag below, set src="images/hero-couple.jpg", and remove the placeholder <div>. -->
+        <!-- Framed Couple Portrait (Kerala Temple Arch Filigree) -->
         <div class="md:col-span-5 flex justify-center reveal-on-scroll">
-          <div class="relative w-64 sm:w-72 aspect-[4/5] p-2.5 rounded-t-full rounded-b-2xl border border-kasavu-gold/45 bg-kasavu-cream/60 shadow-sm">
-            <div class="w-full h-full rounded-t-full rounded-b-xl overflow-hidden border border-kasavu-gold/25 bg-kasavu-cream flex flex-col items-center justify-center text-center p-6 relative">
-              <!-- <img src="images/hero-couple.jpg" alt="Aishwarya and Rebu" class="w-full h-full object-cover" /> -->
-              <svg class="w-12 h-12 text-kasavu-gold/55 mb-3" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
-                <rect x="6" y="10" width="36" height="28" rx="3" />
-                <circle cx="17" cy="20" r="3" />
-                <path d="M8 34 L18 24 L26 31 L32 26 L40 34" />
-              </svg>
-              <p class="font-serif italic text-lg text-kasavu-green">Aishwarya &amp; Rebu</p>
-              <p class="text-[11px] uppercase tracking-widest text-kasavu-slate mt-1">
-                [Couple Portrait Placeholder]
-              </p>
+          <div class="relative w-64 sm:w-80 aspect-[4/5] p-3 rounded-t-full rounded-b-2xl border border-kasavu-gold/60 bg-gradient-to-b from-kasavu-ivory to-kasavu-cream shadow-[0_24px_60px_-20px_rgba(27,67,50,0.22)]">
+            <!-- Outer Gold Corner Accent Dot -->
+            <span class="absolute -top-1.5 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-kasavu-ivory border border-kasavu-gold"></span>
+
+            <div class="w-full h-full rounded-t-full rounded-b-xl overflow-hidden border border-kasavu-gold/35 arch-placeholder-bg relative">
+              <img
+                src="images/hero-couple.jpg"
+                alt="Aishwarya and Rebu"
+                class="w-full h-full object-cover object-center"
+              />
             </div>
           </div>
         </div>
@@ -229,8 +241,8 @@
         class="z-10 flex flex-col items-center gap-1.5 text-kasavu-slate hover:text-kasavu-green transition-colors group"
         aria-label="Scroll to countdown"
       >
-        <span class="text-[10px] uppercase tracking-[0.25em]">Scroll</span>
-        <span class="w-5 h-8 rounded-full border border-kasavu-gold/50 flex justify-center pt-1.5">
+        <span class="text-[10px] uppercase tracking-[0.28em]">Scroll</span>
+        <span class="w-5 h-8 rounded-full border border-kasavu-gold/55 flex justify-center pt-1.5 bg-kasavu-ivory/60">
           <span class="w-1 h-1.5 rounded-full bg-kasavu-gold animate-bounce"></span>
         </span>
       </a>
@@ -239,51 +251,51 @@
     <!-- ===================================================================
          KASAVU JASMINE DIVIDER
          =================================================================== -->
-    <div class="max-w-4xl mx-auto px-6 py-2 flex items-center justify-center gap-4 opacity-70" aria-hidden="true">
-      <div class="h-px flex-1 bg-gradient-to-r from-transparent via-kasavu-gold/40 to-kasavu-gold/60"></div>
-      <svg class="w-6 h-6 text-kasavu-gold" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3">
-        <path d="M16 4 C18 10, 22 14, 28 16 C22 18, 18 22, 16 28 C14 22, 10 18, 4 16 C10 14, 14 10, 16 4 Z" />
+    <div class="max-w-4xl mx-auto px-6 py-3 flex items-center justify-center gap-4 opacity-80" aria-hidden="true">
+      <div class="h-px flex-1 bg-gradient-to-r from-transparent via-kasavu-gold/40 to-kasavu-gold/70"></div>
+      <svg class="w-7 h-7 text-kasavu-gold" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M16 3 C18 10, 22 14, 29 16 C22 18, 18 22, 16 29 C14 22, 10 18, 3 16 C10 14, 14 10, 16 3 Z" />
         <circle cx="16" cy="16" r="2.2" fill="currentColor" />
       </svg>
-      <div class="h-px flex-1 bg-gradient-to-l from-transparent via-kasavu-gold/40 to-kasavu-gold/60"></div>
+      <div class="h-px flex-1 bg-gradient-to-l from-transparent via-kasavu-gold/40 to-kasavu-gold/70"></div>
     </div>
 
     <!-- ===================================================================
          2. LIVE COUNTDOWN TIMER
          =================================================================== -->
-    <section id="countdown" class="py-16 sm:py-20 px-4 sm:px-6">
+    <section id="countdown" class="py-16 sm:py-24 px-4 sm:px-6">
       <div class="max-w-3xl mx-auto text-center reveal-on-scroll">
-        <p class="text-[11px] uppercase tracking-[0.28em] text-kasavu-gold font-medium">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-kasavu-gold font-semibold">
           Counting Down To Forever
         </p>
-        <h2 class="font-serif text-3xl sm:text-4xl text-kasavu-ink mt-2">
+        <h2 class="font-serif text-3xl sm:text-5xl text-kasavu-ink mt-2">
           Until We Say &ldquo;Yes&rdquo;
         </h2>
-        <p class="text-sm text-kasavu-slate mt-1.5">
+        <p class="text-sm text-kasavu-slate mt-2 tracking-wide">
           Monday, March 22, 2027 &bull; Kerala, India
         </p>
 
         <!-- Countdown Cards -->
         <div
           id="countdown-grid"
-          class="mt-8 grid grid-cols-4 gap-2.5 sm:gap-5 max-w-xl mx-auto"
+          class="mt-10 grid grid-cols-4 gap-2.5 sm:gap-5 max-w-2xl mx-auto"
           aria-live="polite"
         >
-          <div class="bg-kasavu-cream/80 border border-kasavu-gold/25 rounded-xl py-4 sm:py-6 px-2 shadow-xs">
+          <div class="heritage-card rounded-2xl py-5 sm:py-7 px-2">
             <span id="cd-days" class="block font-serif text-3xl sm:text-5xl font-semibold text-kasavu-green tabular-nums">00</span>
-            <span class="block text-[10px] sm:text-xs uppercase tracking-[0.2em] text-kasavu-slate mt-1">Days</span>
+            <span class="block text-[10px] sm:text-xs uppercase tracking-[0.22em] text-kasavu-slate mt-1.5">Days</span>
           </div>
-          <div class="bg-kasavu-cream/80 border border-kasavu-gold/25 rounded-xl py-4 sm:py-6 px-2 shadow-xs">
+          <div class="heritage-card rounded-2xl py-5 sm:py-7 px-2">
             <span id="cd-hours" class="block font-serif text-3xl sm:text-5xl font-semibold text-kasavu-green tabular-nums">00</span>
-            <span class="block text-[10px] sm:text-xs uppercase tracking-[0.2em] text-kasavu-slate mt-1">Hours</span>
+            <span class="block text-[10px] sm:text-xs uppercase tracking-[0.22em] text-kasavu-slate mt-1.5">Hours</span>
           </div>
-          <div class="bg-kasavu-cream/80 border border-kasavu-gold/25 rounded-xl py-4 sm:py-6 px-2 shadow-xs">
+          <div class="heritage-card rounded-2xl py-5 sm:py-7 px-2">
             <span id="cd-minutes" class="block font-serif text-3xl sm:text-5xl font-semibold text-kasavu-green tabular-nums">00</span>
-            <span class="block text-[10px] sm:text-xs uppercase tracking-[0.2em] text-kasavu-slate mt-1">Minutes</span>
+            <span class="block text-[10px] sm:text-xs uppercase tracking-[0.22em] text-kasavu-slate mt-1.5">Minutes</span>
           </div>
-          <div class="bg-kasavu-cream/80 border border-kasavu-gold/25 rounded-xl py-4 sm:py-6 px-2 shadow-xs">
-            <span id="cd-seconds" class="block font-serif text-3xl sm:text-5xl font-semibold text-kasavu-gold tabular-nums">00</span>
-            <span class="block text-[10px] sm:text-xs uppercase tracking-[0.2em] text-kasavu-slate mt-1">Seconds</span>
+          <div class="heritage-card rounded-2xl py-5 sm:py-7 px-2">
+            <span id="cd-seconds" class="block font-serif text-3xl sm:text-5xl font-semibold gold-foil-text tabular-nums">00</span>
+            <span class="block text-[10px] sm:text-xs uppercase tracking-[0.22em] text-kasavu-slate mt-1.5">Seconds</span>
           </div>
         </div>
       </div>
@@ -292,12 +304,12 @@
     <!-- ===================================================================
          3. THE EVENTS & SCHEDULE (MUHURTHAM & RECEPTION)
          =================================================================== -->
-    <section id="events" class="py-16 sm:py-24 px-4 sm:px-6 bg-kasavu-cream/65 border-y border-kasavu-gold/15">
+    <section id="events" class="py-16 sm:py-24 px-4 sm:px-6 bg-kasavu-cream/55 border-y border-kasavu-gold/20">
       <div class="max-w-5xl mx-auto">
         <div class="text-center max-w-xl mx-auto reveal-on-scroll">
-          <p class="font-malayalam text-sm text-kasavu-gold mb-1">വിവാഹ ചടങ്ങുകൾ</p>
+          <p class="font-malayalam text-base gold-foil-text font-medium mb-1">വിവാഹ ചടങ്ങുകൾ</p>
           <h2 class="font-serif text-3xl sm:text-5xl text-kasavu-ink">The Wedding Celebrations</h2>
-          <p class="text-sm sm:text-base text-kasavu-slate mt-3">
+          <p class="text-sm sm:text-base text-kasavu-slate mt-3 leading-relaxed">
             Your presence and blessings mean the world to us as we begin this sacred journey together.
           </p>
         </div>
@@ -305,22 +317,23 @@
         <!-- Two-Column Event Cards -->
         <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           <!-- Card 1: Wedding Ceremony (Muhurtham) -->
-          <article class="bg-kasavu-ivory border border-kasavu-gold/30 rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-xs reveal-on-scroll">
+          <article class="heritage-card rounded-2xl p-7 sm:p-9 flex flex-col justify-between reveal-on-scroll">
             <div>
               <div class="flex items-center justify-between gap-2">
-                <span class="text-[11px] uppercase tracking-[0.22em] text-kasavu-gold font-semibold">
+                <span class="text-[11px] uppercase tracking-[0.24em] text-kasavu-gold font-semibold">
                   Sacred Ceremony
                 </span>
-                <span class="text-xs px-2.5 py-0.5 rounded-full bg-kasavu-green/10 text-kasavu-green font-medium">
+                <span class="text-xs px-3 py-1 rounded-full bg-kasavu-green text-kasavu-ivory font-medium tracking-wide">
                   Muhurtham
                 </span>
               </div>
 
-              <h3 class="font-serif text-2xl sm:text-3xl text-kasavu-ink mt-3">
+              <h3 class="font-serif text-3xl sm:text-4xl text-kasavu-ink mt-4">
                 Wedding Ceremony
               </h3>
+              <div class="h-px w-14 bg-kasavu-gold/45 mt-3"></div>
 
-              <dl class="mt-5 space-y-3 text-sm text-kasavu-slate">
+              <dl class="mt-6 space-y-3.5 text-sm text-kasavu-slate">
                 <div class="flex items-start gap-3">
                   <svg class="w-4 h-4 text-kasavu-gold mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                     <rect x="3" y="4" width="18" height="18" rx="2" />
@@ -358,7 +371,7 @@
                   </div>
                 </div>
 
-                <div class="flex items-start gap-3 pt-1">
+                <div class="flex items-start gap-3 pt-2 border-t border-kasavu-gold/15">
                   <svg class="w-4 h-4 text-kasavu-green mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                     <path d="M12 3l3 4 5 1-3 4 1 5-6-2-6 2 1-5-3-4 5-1z" />
                   </svg>
@@ -370,10 +383,10 @@
               </dl>
             </div>
 
-            <div class="mt-7 pt-5 border-t border-kasavu-gold/20 flex flex-wrap gap-3">
+            <div class="mt-8 pt-5 border-t border-kasavu-gold/20 flex flex-wrap gap-3">
               <button
                 type="button"
-                class="add-to-calendar-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-kasavu-green text-kasavu-ivory text-xs font-medium tracking-wider uppercase hover:bg-kasavu-green-dark transition-colors cursor-pointer"
+                class="add-to-calendar-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-kasavu-green text-kasavu-ivory text-xs font-medium tracking-wider uppercase hover:bg-kasavu-green-dark transition-all shadow-sm cursor-pointer"
                 data-title="Aishwarya & Rebu — Wedding Ceremony (Muhurtham)"
                 data-start="20270322T103000"
                 data-end="20270322T113000"
@@ -393,22 +406,23 @@
           </article>
 
           <!-- Card 2: Wedding Reception -->
-          <article class="bg-kasavu-ivory border border-kasavu-gold/30 rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-xs reveal-on-scroll">
+          <article class="heritage-card rounded-2xl p-7 sm:p-9 flex flex-col justify-between reveal-on-scroll">
             <div>
               <div class="flex items-center justify-between gap-2">
-                <span class="text-[11px] uppercase tracking-[0.22em] text-kasavu-gold font-semibold">
+                <span class="text-[11px] uppercase tracking-[0.24em] text-kasavu-gold font-semibold">
                   Feast &amp; Celebration
                 </span>
-                <span class="text-xs px-2.5 py-0.5 rounded-full bg-kasavu-gold/15 text-kasavu-gold font-medium">
+                <span class="text-xs px-3 py-1 rounded-full bg-kasavu-gold/15 text-kasavu-gold border border-kasavu-gold/30 font-medium tracking-wide">
                   Reception
                 </span>
               </div>
 
-              <h3 class="font-serif text-2xl sm:text-3xl text-kasavu-ink mt-3">
+              <h3 class="font-serif text-3xl sm:text-4xl text-kasavu-ink mt-4">
                 Wedding Reception
               </h3>
+              <div class="h-px w-14 bg-kasavu-gold/45 mt-3"></div>
 
-              <dl class="mt-5 space-y-3 text-sm text-kasavu-slate">
+              <dl class="mt-6 space-y-3.5 text-sm text-kasavu-slate">
                 <div class="flex items-start gap-3">
                   <svg class="w-4 h-4 text-kasavu-gold mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                     <rect x="3" y="4" width="18" height="18" rx="2" />
@@ -446,7 +460,7 @@
                   </div>
                 </div>
 
-                <div class="flex items-start gap-3 pt-1">
+                <div class="flex items-start gap-3 pt-2 border-t border-kasavu-gold/15">
                   <svg class="w-4 h-4 text-kasavu-green mt-0.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                     <path d="M12 3l3 4 5 1-3 4 1 5-6-2-6 2 1-5-3-4 5-1z" />
                   </svg>
@@ -458,10 +472,10 @@
               </dl>
             </div>
 
-            <div class="mt-7 pt-5 border-t border-kasavu-gold/20 flex flex-wrap gap-3">
+            <div class="mt-8 pt-5 border-t border-kasavu-gold/20 flex flex-wrap gap-3">
               <button
                 type="button"
-                class="add-to-calendar-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-kasavu-green text-kasavu-ivory text-xs font-medium tracking-wider uppercase hover:bg-kasavu-green-dark transition-colors cursor-pointer"
+                class="add-to-calendar-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-kasavu-green text-kasavu-ivory text-xs font-medium tracking-wider uppercase hover:bg-kasavu-green-dark transition-all shadow-sm cursor-pointer"
                 data-title="Aishwarya & Rebu — Wedding Reception"
                 data-start="20270322T123000"
                 data-end="20270322T153000"
@@ -489,16 +503,17 @@
     <section id="venue" class="py-16 sm:py-24 px-4 sm:px-6">
       <div class="max-w-5xl mx-auto">
         <div class="text-center max-w-xl mx-auto reveal-on-scroll">
-          <p class="text-[11px] uppercase tracking-[0.28em] text-kasavu-gold font-medium">Location &amp; Travel</p>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-kasavu-gold font-semibold">Location &amp; Travel</p>
           <h2 class="font-serif text-3xl sm:text-5xl text-kasavu-ink mt-2">Venue &amp; Directions</h2>
         </div>
 
         <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           <!-- Venue Details & Travel Info -->
-          <div class="lg:col-span-5 bg-kasavu-cream/70 border border-kasavu-gold/25 rounded-2xl p-6 sm:p-8 flex flex-col justify-between reveal-on-scroll">
+          <div class="lg:col-span-5 heritage-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between reveal-on-scroll">
             <div>
-              <h3 class="font-serif text-2xl text-kasavu-green">[Venue Name]</h3>
-              <address class="not-italic text-sm sm:text-base text-kasavu-slate mt-2 leading-relaxed">
+              <span class="text-[10px] uppercase tracking-[0.25em] text-kasavu-gold font-semibold">Destination</span>
+              <h3 class="font-serif text-2xl sm:text-3xl text-kasavu-green mt-1">[Venue Name]</h3>
+              <address class="not-italic text-sm sm:text-base text-kasavu-slate mt-2.5 leading-relaxed">
                 [Street Address / Landmark]<br />
                 [City / Town], Kerala &ndash; [PIN Code]<br />
                 India
@@ -522,7 +537,7 @@
                 href="https://maps.google.com/?q=Kerala,India"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-kasavu-green text-kasavu-ivory text-xs sm:text-sm font-medium tracking-wider uppercase hover:bg-kasavu-green-dark transition-colors"
+                class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-kasavu-green text-kasavu-ivory text-xs sm:text-sm font-medium tracking-[0.16em] uppercase hover:bg-kasavu-green-dark transition-all shadow-md"
               >
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <polygon points="3 11 22 2 13 21 11 13 3 11" />
@@ -534,15 +549,15 @@
 
           <!-- Interactive Google Map Embed Placeholder -->
           <!-- TO REPLACE MAP: Swap the iframe src below with your venue's Google Maps Embed URL (Share -> Embed a map). -->
-          <div class="lg:col-span-7 min-h-[300px] sm:min-h-[380px] rounded-2xl overflow-hidden border border-kasavu-gold/30 bg-kasavu-cream relative shadow-xs reveal-on-scroll">
+          <div class="lg:col-span-7 min-h-[320px] sm:min-h-[400px] rounded-2xl overflow-hidden border border-kasavu-gold/35 bg-kasavu-cream relative shadow-[0_14px_36px_-18px_rgba(27,67,50,0.18)] reveal-on-scroll">
             <iframe
               title="Wedding Venue Map — Kerala, India"
               src="https://maps.google.com/maps?q=Kerala,India&t=&z=8&ie=UTF8&iwloc=&output=embed"
-              class="w-full h-full min-h-[300px] sm:min-h-[380px] border-0 grayscale-[20%] contrast-[0.95]"
+              class="w-full h-full min-h-[320px] sm:min-h-[400px] border-0 grayscale-[15%] contrast-[0.96]"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
             ></iframe>
-            <div class="pointer-events-none absolute bottom-3 left-3 bg-kasavu-ivory/90 backdrop-blur-xs border border-kasavu-gold/30 rounded-lg px-3 py-1.5 text-[11px] text-kasavu-slate">
+            <div class="pointer-events-none absolute bottom-3 left-3 bg-kasavu-ivory/95 backdrop-blur-sm border border-kasavu-gold/35 rounded-lg px-3.5 py-1.5 text-[11px] text-kasavu-slate shadow-sm">
               Placeholder Map &bull; Swap embed URL for exact venue pin
             </div>
           </div>
@@ -553,10 +568,10 @@
     <!-- ===================================================================
          5. PHOTO GALLERY / OUR STORY (ASYMMETRIC MASONRY + LIGHTBOX)
          =================================================================== -->
-    <section id="story" class="py-16 sm:py-24 px-4 sm:px-6 bg-kasavu-cream/65 border-y border-kasavu-gold/15">
+    <section id="story" class="py-16 sm:py-24 px-4 sm:px-6 bg-kasavu-cream/55 border-y border-kasavu-gold/20">
       <div class="max-w-5xl mx-auto">
         <div class="text-center max-w-xl mx-auto reveal-on-scroll">
-          <p class="text-[11px] uppercase tracking-[0.28em] text-kasavu-gold font-medium">Moments Together</p>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-kasavu-gold font-semibold">Moments Together</p>
           <h2 class="font-serif text-3xl sm:text-5xl text-kasavu-ink mt-2">Our Story &amp; Gallery</h2>
           <p class="text-sm sm:text-base text-kasavu-slate mt-3">
             A glimpse into our journey leading up to March 22, 2027. Tap any frame to view.
@@ -569,79 +584,85 @@
           <!-- Photo 1 (Tall) -->
           <button
             type="button"
-            class="gallery-item group relative w-full break-inside-avoid rounded-xl overflow-hidden border border-kasavu-gold/30 bg-kasavu-ivory aspect-[3/4] flex flex-col items-center justify-center p-5 text-center cursor-pointer transition-transform hover:-translate-y-0.5 reveal-on-scroll"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[3/4] flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
             data-caption="The First Meeting — [City / Year]"
             data-index="0"
           >
             <!-- <img src="images/gallery-1.jpg" alt="The First Meeting" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-xl text-kasavu-green">01</span>
-            <span class="text-xs uppercase tracking-widest text-kasavu-slate mt-2">[Photo 1 Placeholder]</span>
-            <span class="text-[11px] text-kasavu-gold mt-1">The First Meeting</span>
+            <span class="font-serif italic text-3xl gold-foil-text">01</span>
+            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
+            <span class="font-serif text-base sm:text-lg text-kasavu-green">The First Meeting</span>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 1]</span>
           </button>
 
-          <!-- Photo 2 (Square-ish) -->
+          <!-- Photo 2 (Square) -->
           <button
             type="button"
-            class="gallery-item group relative w-full break-inside-avoid rounded-xl overflow-hidden border border-kasavu-gold/30 bg-kasavu-ivory aspect-square flex flex-col items-center justify-center p-5 text-center cursor-pointer transition-transform hover:-translate-y-0.5 reveal-on-scroll"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-square flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
             data-caption="Golden Hour in Kerala"
             data-index="1"
           >
             <!-- <img src="images/gallery-2.jpg" alt="Golden Hour in Kerala" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-xl text-kasavu-green">02</span>
-            <span class="text-xs uppercase tracking-widest text-kasavu-slate mt-2">[Photo 2 Placeholder]</span>
-            <span class="text-[11px] text-kasavu-gold mt-1">Golden Hour</span>
+            <span class="font-serif italic text-3xl gold-foil-text">02</span>
+            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
+            <span class="font-serif text-base sm:text-lg text-kasavu-green">Golden Hour</span>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 2]</span>
           </button>
 
           <!-- Photo 3 (Landscape) -->
           <button
             type="button"
-            class="gallery-item group relative w-full break-inside-avoid rounded-xl overflow-hidden border border-kasavu-gold/30 bg-kasavu-ivory aspect-[4/3] flex flex-col items-center justify-center p-5 text-center cursor-pointer transition-transform hover:-translate-y-0.5 reveal-on-scroll"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[4/3] flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
             data-caption="The Proposal — She Said Yes"
             data-index="2"
           >
             <!-- <img src="images/gallery-3.jpg" alt="The Proposal" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-xl text-kasavu-green">03</span>
-            <span class="text-xs uppercase tracking-widest text-kasavu-slate mt-2">[Photo 3 Placeholder]</span>
-            <span class="text-[11px] text-kasavu-gold mt-1">The Proposal</span>
+            <span class="font-serif italic text-3xl gold-foil-text">03</span>
+            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
+            <span class="font-serif text-base sm:text-lg text-kasavu-green">The Proposal</span>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 3]</span>
           </button>
 
           <!-- Photo 4 (Tall) -->
           <button
             type="button"
-            class="gallery-item group relative w-full break-inside-avoid rounded-xl overflow-hidden border border-kasavu-gold/30 bg-kasavu-ivory aspect-[3/4] flex flex-col items-center justify-center p-5 text-center cursor-pointer transition-transform hover:-translate-y-0.5 reveal-on-scroll"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[3/4] flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
             data-caption="Family Blessings &amp; Engagement"
             data-index="3"
           >
             <!-- <img src="images/gallery-4.jpg" alt="Family Blessings" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-xl text-kasavu-green">04</span>
-            <span class="text-xs uppercase tracking-widest text-kasavu-slate mt-2">[Photo 4 Placeholder]</span>
-            <span class="text-[11px] text-kasavu-gold mt-1">Engagement</span>
+            <span class="font-serif italic text-3xl gold-foil-text">04</span>
+            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
+            <span class="font-serif text-base sm:text-lg text-kasavu-green">Engagement</span>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 4]</span>
           </button>
 
           <!-- Photo 5 (Landscape) -->
           <button
             type="button"
-            class="gallery-item group relative w-full break-inside-avoid rounded-xl overflow-hidden border border-kasavu-gold/30 bg-kasavu-ivory aspect-[4/3] flex flex-col items-center justify-center p-5 text-center cursor-pointer transition-transform hover:-translate-y-0.5 reveal-on-scroll"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[4/3] flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
             data-caption="Backwaters &amp; Kasavu"
             data-index="4"
           >
             <!-- <img src="images/gallery-5.jpg" alt="Backwaters and Kasavu" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-xl text-kasavu-green">05</span>
-            <span class="text-xs uppercase tracking-widest text-kasavu-slate mt-2">[Photo 5 Placeholder]</span>
-            <span class="text-[11px] text-kasavu-gold mt-1">Kerala Memories</span>
+            <span class="font-serif italic text-3xl gold-foil-text">05</span>
+            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
+            <span class="font-serif text-base sm:text-lg text-kasavu-green">Kerala Memories</span>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 5]</span>
           </button>
 
           <!-- Photo 6 (Square) -->
           <button
             type="button"
-            class="gallery-item group relative w-full break-inside-avoid rounded-xl overflow-hidden border border-kasavu-gold/30 bg-kasavu-ivory aspect-square flex flex-col items-center justify-center p-5 text-center cursor-pointer transition-transform hover:-translate-y-0.5 reveal-on-scroll"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-square flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
             data-caption="Counting Down to March 22, 2027"
             data-index="5"
           >
             <!-- <img src="images/gallery-6.jpg" alt="Counting Down" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-xl text-kasavu-green">06</span>
-            <span class="text-xs uppercase tracking-widest text-kasavu-slate mt-2">[Photo 6 Placeholder]</span>
-            <span class="text-[11px] text-kasavu-gold mt-1">Forever Begins</span>
+            <span class="font-serif italic text-3xl gold-foil-text">06</span>
+            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
+            <span class="font-serif text-base sm:text-lg text-kasavu-green">Forever Begins</span>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 6]</span>
           </button>
         </div>
       </div>
@@ -653,8 +674,8 @@
     <section id="rsvp" class="py-16 sm:py-24 px-4 sm:px-6">
       <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <!-- RSVP Form -->
-        <div class="lg:col-span-6 bg-kasavu-cream/70 border border-kasavu-gold/30 rounded-2xl p-6 sm:p-8 reveal-on-scroll">
-          <p class="font-malayalam text-sm text-kasavu-gold mb-1">ആശംസകൾ</p>
+        <div class="lg:col-span-6 heritage-card rounded-2xl p-7 sm:p-9 reveal-on-scroll">
+          <p class="font-malayalam text-base gold-foil-text font-medium mb-1">ആശംസകൾ</p>
           <h2 class="font-serif text-3xl sm:text-4xl text-kasavu-ink">RSVP &amp; Blessings</h2>
           <p class="text-sm text-kasavu-slate mt-2">
             Kindly let us know if you will be joining us by February 28, 2027.
@@ -671,7 +692,7 @@
                 type="text"
                 required
                 placeholder="e.g., Meera &amp; Arjun Nair"
-                class="w-full rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory px-4 py-2.5 text-sm text-kasavu-ink placeholder:text-kasavu-slate/50 focus:outline-none focus:ring-2 focus:ring-kasavu-green/30 focus:border-kasavu-green"
+                class="w-full rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory/90 px-4 py-2.5 text-sm text-kasavu-ink placeholder:text-kasavu-slate/50 focus:outline-none focus:ring-2 focus:ring-kasavu-green/30 focus:border-kasavu-green"
               />
             </div>
 
@@ -686,7 +707,7 @@
                   type="tel"
                   required
                   placeholder="+91 98XXX XXXXX"
-                  class="w-full rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory px-4 py-2.5 text-sm text-kasavu-ink placeholder:text-kasavu-slate/50 focus:outline-none focus:ring-2 focus:ring-kasavu-green/30 focus:border-kasavu-green"
+                  class="w-full rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory/90 px-4 py-2.5 text-sm text-kasavu-ink placeholder:text-kasavu-slate/50 focus:outline-none focus:ring-2 focus:ring-kasavu-green/30 focus:border-kasavu-green"
                 />
               </div>
 
@@ -697,7 +718,7 @@
                 <select
                   id="guest-count"
                   name="guests"
-                  class="w-full rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory px-4 py-2.5 text-sm text-kasavu-ink focus:outline-none focus:ring-2 focus:ring-kasavu-green/30 focus:border-kasavu-green"
+                  class="w-full rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory/90 px-4 py-2.5 text-sm text-kasavu-ink focus:outline-none focus:ring-2 focus:ring-kasavu-green/30 focus:border-kasavu-green"
                 >
                   <option value="1">1 Guest</option>
                   <option value="2" selected>2 Guests</option>
@@ -713,11 +734,11 @@
                 Attending Status *
               </span>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <label class="flex items-center gap-2.5 rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory px-4 py-2.5 text-sm cursor-pointer hover:border-kasavu-green transition-colors">
+                <label class="flex items-center gap-2.5 rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory/90 px-4 py-2.5 text-sm cursor-pointer hover:border-kasavu-green transition-colors">
                   <input type="radio" name="attending" value="Joyfully Accepts" checked class="accent-kasavu-green" />
                   <span>Joyfully Accepts</span>
                 </label>
-                <label class="flex items-center gap-2.5 rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory px-4 py-2.5 text-sm cursor-pointer hover:border-kasavu-green transition-colors">
+                <label class="flex items-center gap-2.5 rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory/90 px-4 py-2.5 text-sm cursor-pointer hover:border-kasavu-green transition-colors">
                   <input type="radio" name="attending" value="Regretfully Declines" class="accent-kasavu-green" />
                   <span>Regretfully Declines</span>
                 </label>
@@ -733,13 +754,13 @@
                 name="blessing"
                 rows="3"
                 placeholder="Write a warm wish for Aishwarya &amp; Rebu..."
-                class="w-full rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory px-4 py-2.5 text-sm text-kasavu-ink placeholder:text-kasavu-slate/50 focus:outline-none focus:ring-2 focus:ring-kasavu-green/30 focus:border-kasavu-green"
+                class="w-full rounded-xl border border-kasavu-gold/35 bg-kasavu-ivory/90 px-4 py-2.5 text-sm text-kasavu-ink placeholder:text-kasavu-slate/50 focus:outline-none focus:ring-2 focus:ring-kasavu-green/30 focus:border-kasavu-green"
               ></textarea>
             </div>
 
             <button
               type="submit"
-              class="w-full py-3 rounded-full bg-kasavu-green text-kasavu-ivory text-xs sm:text-sm font-medium tracking-wider uppercase hover:bg-kasavu-green-dark transition-colors cursor-pointer"
+              class="w-full py-3.5 rounded-full bg-kasavu-green text-kasavu-ivory text-xs sm:text-sm font-medium tracking-[0.16em] uppercase hover:bg-kasavu-green-dark transition-all shadow-md cursor-pointer"
             >
               Send RSVP &amp; Blessings
             </button>
@@ -756,15 +777,15 @@
 
         <!-- Blessings Wall -->
         <div class="lg:col-span-6 reveal-on-scroll">
-          <div class="flex items-baseline justify-between border-b border-kasavu-gold/25 pb-3">
+          <div class="flex items-baseline justify-between border-b border-kasavu-gold/30 pb-3">
             <div>
-              <p class="text-[11px] uppercase tracking-[0.25em] text-kasavu-gold font-medium">Warm Wishes</p>
-              <h3 class="font-serif text-2xl sm:text-3xl text-kasavu-ink mt-1">Blessings Wall</h3>
+              <p class="text-[11px] uppercase tracking-[0.28em] text-kasavu-gold font-semibold">Warm Wishes</p>
+              <h3 class="font-serif text-3xl sm:text-4xl text-kasavu-ink mt-1">Blessings Wall</h3>
             </div>
-            <span id="blessings-count" class="text-xs text-kasavu-slate"></span>
+            <span id="blessings-count" class="text-xs font-medium text-kasavu-slate"></span>
           </div>
 
-          <div id="blessings-wall" class="mt-5 space-y-4 max-h-[480px] overflow-y-auto pr-1">
+          <div id="blessings-wall" class="mt-5 space-y-4 max-h-[500px] overflow-y-auto pr-1">
             <!-- Populated dynamically by script.js -->
           </div>
         </div>
@@ -775,17 +796,17 @@
   <!-- =====================================================================
        FOOTER
        ===================================================================== -->
-  <footer class="bg-kasavu-cream/80 border-t border-kasavu-gold/20 py-10 px-4 text-center pb-24 sm:pb-12">
-    <p class="font-malayalam text-sm text-kasavu-gold">സ്നേഹപൂർവ്വം</p>
-    <p class="font-serif text-2xl text-kasavu-green mt-1">Aishwarya &amp; Rebu</p>
-    <p class="text-xs text-kasavu-slate mt-1.5">March 22, 2027 &bull; Kerala, India</p>
+  <footer class="bg-kasavu-cream/85 border-t border-kasavu-gold/25 py-12 px-4 text-center pb-24 sm:pb-14">
+    <p class="font-malayalam text-base gold-foil-text font-medium">സ്നേഹപൂർവ്വം</p>
+    <p class="font-serif text-3xl text-kasavu-green mt-1.5">Aishwarya &amp; Rebu</p>
+    <p class="text-xs tracking-[0.2em] uppercase text-kasavu-slate mt-2">March 22, 2027 &bull; Kerala, India</p>
   </footer>
 
   <!-- =====================================================================
        7. FLOATING AMBIENT AUDIO & WHATSAPP SHARE BAR
        ===================================================================== -->
   <div
-    class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 flex items-center gap-2 bg-kasavu-ivory/95 backdrop-blur-md border border-kasavu-gold/40 rounded-full px-3 py-1.5 shadow-lg"
+    class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 flex items-center gap-2 bg-kasavu-ivory/95 backdrop-blur-md border border-kasavu-gold/45 rounded-full px-3.5 py-1.5 shadow-[0_10px_30px_-10px_rgba(27,67,50,0.3)]"
     role="region"
     aria-label="Audio and Share Controls"
   >
@@ -822,7 +843,7 @@
       href="#"
       target="_blank"
       rel="noopener noreferrer"
-      class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-kasavu-green text-kasavu-ivory text-xs font-medium hover:bg-kasavu-green-dark transition-colors"
+      class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-kasavu-green text-kasavu-ivory text-xs font-medium hover:bg-kasavu-green-dark transition-colors"
     >
       <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.18-4.96-4.38-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.39 1.48.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z" />
@@ -860,7 +881,7 @@
     </button>
 
     <div class="max-w-xl w-full bg-kasavu-ivory rounded-2xl overflow-hidden border border-kasavu-gold/40 shadow-2xl">
-      <div id="lightbox-content" class="aspect-[4/3] bg-kasavu-cream flex flex-col items-center justify-center p-8 text-center">
+      <div id="lightbox-content" class="aspect-[4/3] arch-placeholder-bg flex flex-col items-center justify-center p-8 text-center">
         <!-- Dynamically populated -->
       </div>
       <div class="px-5 py-3.5 bg-kasavu-ivory border-t border-kasavu-gold/20 flex items-center justify-between gap-4">
