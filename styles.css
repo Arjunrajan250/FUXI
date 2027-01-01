@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Kerala Heritage Editorial — Custom Styles
+   ========================================================================== */
+
+/* Subtle Kasavu (gold-and-cream woven border) top accent */
+.kasavu-top-border {
+  height: 6px;
+  background: repeating-linear-gradient(
+    90deg,
+    #B8860B 0px,
+    #B8860B 18px,
+    #FAF7F0 18px,
+    #FAF7F0 22px,
+    #1B4332 22px,
+    #1B4332 26px,
+    #FAF7F0 26px,
+    #FAF7F0 30px
+  );
+  opacity: 0.85;
+}
+
+/* Lightweight Scroll-Reveal Animation (driven by IntersectionObserver) */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Subtle custom scrollbar for Blessings Wall */
+#blessings-wall::-webkit-scrollbar {
+  width: 5px;
+}
+
+#blessings-wall::-webkit-scrollbar-track {
+  background: #F2ECE1;
+  border-radius: 9999px;
+}
+
+#blessings-wall::-webkit-scrollbar-thumb {
+  background: rgba(184, 134, 11, 0.35);
+  border-radius: 9999px;
+}
+
+#blessings-wall::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 134, 11, 0.6);
+}
