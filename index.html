@@ -115,9 +115,14 @@
   </div>
 
   <!-- =====================================================================
-       AUTHENTIC WOVEN KASAVU TOP BORDER
+       AUTHENTIC WOVEN KASAVU TOP BORDER + SCROLL PROGRESS HAIRLINE
        ===================================================================== -->
   <div class="kasavu-top-border w-full" aria-hidden="true"></div>
+  <div
+    id="scroll-progress"
+    class="fixed top-0 left-0 h-[2.5px] bg-gradient-to-r from-kasavu-gold via-kasavu-gold-light to-kasavu-green z-50 w-0 transition-[width] duration-75"
+    aria-hidden="true"
+  ></div>
 
   <!-- =====================================================================
        MINIMAL STICKY NAVIGATION (MOBILE-FIRST)
@@ -181,6 +186,11 @@
         <path d="M95 65 C135 40, 175 55, 200 85" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
         <path d="M95 65 C120 75, 150 98, 168 128" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
       </svg>
+
+      <!-- Ambient Floating Golden Motes -->
+      <span class="gold-mote pointer-events-none absolute top-24 left-[14%] w-2 h-2 rounded-full bg-kasavu-gold-light/40" aria-hidden="true"></span>
+      <span class="gold-mote-slow pointer-events-none absolute top-40 right-[12%] w-2.5 h-2.5 rounded-full bg-kasavu-gold/35" aria-hidden="true"></span>
+      <span class="gold-mote pointer-events-none hidden sm:block bottom-28 left-[22%] w-1.5 h-1.5 rounded-full bg-kasavu-gold-light/45" aria-hidden="true"></span>
 
       <!-- Top Greeting & Illuminated Nilavilakku Motif -->
       <div class="text-center max-w-2xl mx-auto z-10 reveal-on-scroll">
@@ -286,6 +296,13 @@
                 alt="Aishwarya and Rebu"
                 class="w-full h-full object-cover object-center"
               />
+            </div>
+
+            <!-- Editorial Save-the-Date Pill on Arch Base -->
+            <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-kasavu-ivory border border-kasavu-gold/55 rounded-full px-4 py-1 shadow-sm whitespace-nowrap">
+              <span class="font-serif text-xs sm:text-sm tracking-[0.22em] text-kasavu-green font-semibold">
+                22 &bull; 03 &bull; 2027
+              </span>
             </div>
           </div>
         </div>
@@ -664,6 +681,25 @@
           <p class="text-sm sm:text-base text-kasavu-slate mt-3">
             A glimpse into our journey leading up to March 22, 2027. Tap any frame to view.
           </p>
+        </div>
+
+        <!-- 3-Step Story Milestone Strip -->
+        <div class="mt-8 sm:mt-10 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-5 reveal-on-scroll">
+          <div class="heritage-card rounded-2xl p-4 sm:p-5 text-center">
+            <span class="text-[10px] uppercase tracking-[0.24em] text-kasavu-gold font-semibold">Chapter I</span>
+            <h3 class="font-serif text-xl text-kasavu-green mt-1">First Met</h3>
+            <p class="text-xs text-kasavu-slate mt-1">[Where two paths crossed]</p>
+          </div>
+          <div class="heritage-card rounded-2xl p-4 sm:p-5 text-center reveal-delay-1">
+            <span class="text-[10px] uppercase tracking-[0.24em] text-kasavu-gold font-semibold">Chapter II</span>
+            <h3 class="font-serif text-xl text-kasavu-green mt-1">The Proposal</h3>
+            <p class="text-xs text-kasavu-slate mt-1">[A quiet promise &amp; &ldquo;Yes&rdquo;]</p>
+          </div>
+          <div class="heritage-card rounded-2xl p-4 sm:p-5 text-center reveal-delay-2">
+            <span class="text-[10px] uppercase tracking-[0.24em] text-kasavu-gold font-semibold">Chapter III</span>
+            <h3 class="font-serif text-xl text-kasavu-green mt-1">Forever Begins</h3>
+            <p class="text-xs text-kasavu-slate mt-1">March 22, 2027 &bull; Kerala</p>
+          </div>
         </div>
 
         <!-- Asymmetric 6-Photo Masonry Grid -->

@@ -10,6 +10,7 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initScrollProgress();
   initScrollReveal();
   initCountdown();
   initCalendarButtons();
@@ -17,6 +18,24 @@ document.addEventListener('DOMContentLoaded', () => {
   initRSVP();
   initFloatingBar();
 });
+
+/* =========================================================================
+   0. TOP SCROLL PROGRESS HAIRLINE
+   ========================================================================= */
+function initScrollProgress() {
+  const bar = document.getElementById('scroll-progress');
+  if (!bar) return;
+
+  const update = () => {
+    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+    bar.style.width = `${pct}%`;
+  };
+
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+}
 
 /* =========================================================================
    1. SCROLL-REVEAL ANIMATIONS
