@@ -15,7 +15,9 @@
     property="og:description"
     content="Join us in celebrating our wedding on March 22, 2027 in Kerala, India. Tap to view schedule, venue &amp; RSVP."
   />
+  <meta property="og:image" content="images/hero-couple.jpg" />
   <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & Noto Serif Malayalam -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -167,8 +169,8 @@
         <p class="font-malayalam text-base sm:text-lg gold-foil-text font-medium tracking-wider mb-1.5">
           ശുഭവിവാഹം
         </p>
-        <p class="text-[11px] sm:text-xs uppercase tracking-[0.32em] text-kasavu-slate">
-          Together with our families
+        <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-kasavu-slate">
+          With the blessings of <span class="text-kasavu-ink font-medium">[Bride&rsquo;s Parents]</span> &amp; <span class="text-kasavu-ink font-medium">[Groom&rsquo;s Parents]</span>
         </p>
       </div>
 
@@ -466,7 +468,7 @@
                   </svg>
                   <div>
                     <dt class="text-[11px] uppercase tracking-wider text-kasavu-green font-semibold">Note</dt>
-                    <dd class="italic text-kasavu-ink">Traditional Sadya / Dinner &amp; Music to follow</dd>
+                    <dd class="italic text-kasavu-ink">Traditional Kerala Sadya served on banana leaf, followed by music &amp; celebrations</dd>
                   </div>
                 </div>
               </dl>
@@ -493,6 +495,30 @@
               </button>
             </div>
           </article>
+        </div>
+
+        <!-- Pre-Wedding & Blessings Strip -->
+        <div class="mt-6 sm:mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 reveal-on-scroll">
+          <div class="heritage-card rounded-2xl p-5 sm:p-6">
+            <span class="text-[10px] uppercase tracking-[0.24em] text-kasavu-gold font-semibold">
+              Pre-Wedding Eve (Optional)
+            </span>
+            <h3 class="font-serif text-xl sm:text-2xl text-kasavu-ink mt-1">
+              Madhuramveppu &amp; Haldi
+            </h3>
+            <p class="text-xs sm:text-sm text-kasavu-slate mt-1.5 leading-relaxed">
+              [Sunday, March 21, 2027 &bull; Evening &bull; Family Residence / Venue]
+            </p>
+          </div>
+
+          <div class="heritage-card rounded-2xl p-5 sm:p-6 flex flex-col justify-center">
+            <span class="text-[10px] uppercase tracking-[0.24em] text-kasavu-green font-semibold">
+              A Note From Us
+            </span>
+            <p class="font-serif italic text-lg sm:text-xl text-kasavu-ink mt-1.5 leading-snug">
+              &ldquo;Your presence and warm blessings are the only gift we ask for.&rdquo;
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -527,6 +553,14 @@
                 <div>
                   <p class="text-[11px] uppercase tracking-wider text-kasavu-gold font-semibold">Nearest Airport</p>
                   <p class="mt-0.5">[e.g., Cochin International Airport (COK) &mdash; approx. 45 mins]</p>
+                </div>
+                <div>
+                  <p class="text-[11px] uppercase tracking-wider text-kasavu-gold font-semibold">Stay &amp; Hospitality</p>
+                  <p class="mt-0.5">[Recommended Hotel / Homestay near venue]</p>
+                </div>
+                <div>
+                  <p class="text-[11px] uppercase tracking-wider text-kasavu-gold font-semibold">Family Contact</p>
+                  <p class="mt-0.5">[Name &mdash; +91 XXXXX XXXXX]</p>
                 </div>
               </div>
             </div>
@@ -579,90 +613,65 @@
         </div>
 
         <!-- Asymmetric 6-Photo Masonry Grid -->
-        <!-- TO REPLACE PHOTOS: Update data-src & uncomment <img> inside each gallery-item button -->
-        <div class="mt-12 columns-2 md:columns-3 gap-4 sm:gap-5 space-y-4 sm:space-y-5">
+        <div class="mt-10 sm:mt-12 columns-2 md:columns-3 gap-3 sm:gap-5 space-y-3 sm:space-y-5">
           <!-- Photo 1 (Tall) -->
           <button
             type="button"
-            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[3/4] flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
-            data-caption="The First Meeting — [City / Year]"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[3/4] block cursor-pointer reveal-on-scroll"
+            data-caption="Under the City Lights"
             data-index="0"
           >
-            <!-- <img src="images/gallery-1.jpg" alt="The First Meeting" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-3xl gold-foil-text">01</span>
-            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
-            <span class="font-serif text-base sm:text-lg text-kasavu-green">The First Meeting</span>
-            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 1]</span>
+            <img src="images/gallery-1.jpg" alt="Aishwarya and Rebu under the city lights" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" />
           </button>
 
           <!-- Photo 2 (Square) -->
           <button
             type="button"
-            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-square flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
-            data-caption="Golden Hour in Kerala"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-square block cursor-pointer reveal-on-scroll"
+            data-caption="Golden Hour Together"
             data-index="1"
           >
-            <!-- <img src="images/gallery-2.jpg" alt="Golden Hour in Kerala" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-3xl gold-foil-text">02</span>
-            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
-            <span class="font-serif text-base sm:text-lg text-kasavu-green">Golden Hour</span>
-            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 2]</span>
+            <img src="images/gallery-2.jpg" alt="Aishwarya and Rebu in golden hour" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" loading="lazy" />
           </button>
 
-          <!-- Photo 3 (Landscape) -->
+          <!-- Photo 3 (Tall) -->
           <button
             type="button"
-            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[4/3] flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
-            data-caption="The Proposal — She Said Yes"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[3/4] block cursor-pointer reveal-on-scroll"
+            data-caption="Skyline Evenings"
             data-index="2"
           >
-            <!-- <img src="images/gallery-3.jpg" alt="The Proposal" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-3xl gold-foil-text">03</span>
-            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
-            <span class="font-serif text-base sm:text-lg text-kasavu-green">The Proposal</span>
-            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 3]</span>
+            <img src="images/gallery-3.jpg" alt="Aishwarya and Rebu skyline evening" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" loading="lazy" />
           </button>
 
-          <!-- Photo 4 (Tall) -->
+          <!-- Photo 4 (Square) -->
           <button
             type="button"
-            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[3/4] flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
-            data-caption="Family Blessings &amp; Engagement"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-square block cursor-pointer reveal-on-scroll"
+            data-caption="Warm Sunbeams &amp; Smiles"
             data-index="3"
           >
-            <!-- <img src="images/gallery-4.jpg" alt="Family Blessings" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-3xl gold-foil-text">04</span>
-            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
-            <span class="font-serif text-base sm:text-lg text-kasavu-green">Engagement</span>
-            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 4]</span>
+            <img src="images/gallery-4.jpg" alt="Aishwarya and Rebu smiling together" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" loading="lazy" />
           </button>
 
-          <!-- Photo 5 (Landscape) -->
+          <!-- Photo 5 (Tall) -->
           <button
             type="button"
-            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[4/3] flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
-            data-caption="Backwaters &amp; Kasavu"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-[3/4] block cursor-pointer reveal-on-scroll"
+            data-caption="Hand in Hand"
             data-index="4"
           >
-            <!-- <img src="images/gallery-5.jpg" alt="Backwaters and Kasavu" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-3xl gold-foil-text">05</span>
-            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
-            <span class="font-serif text-base sm:text-lg text-kasavu-green">Kerala Memories</span>
-            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 5]</span>
+            <img src="images/gallery-5.jpg" alt="Aishwarya and Rebu holding hands" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" loading="lazy" />
           </button>
 
           <!-- Photo 6 (Square) -->
           <button
             type="button"
-            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-square flex flex-col items-center justify-center p-5 text-center cursor-pointer reveal-on-scroll"
+            class="gallery-item heritage-card group relative w-full break-inside-avoid rounded-2xl overflow-hidden arch-placeholder-bg aspect-square block cursor-pointer reveal-on-scroll"
             data-caption="Counting Down to March 22, 2027"
             data-index="5"
           >
-            <!-- <img src="images/gallery-6.jpg" alt="Counting Down" class="absolute inset-0 w-full h-full object-cover" /> -->
-            <span class="font-serif italic text-3xl gold-foil-text">06</span>
-            <span class="h-px w-8 bg-kasavu-gold/40 my-2.5"></span>
-            <span class="font-serif text-base sm:text-lg text-kasavu-green">Forever Begins</span>
-            <span class="text-[10px] uppercase tracking-[0.22em] text-kasavu-slate mt-1">[Photo 6]</span>
+            <img src="images/hero-couple.jpg" alt="Aishwarya and Rebu traditional portrait" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" loading="lazy" />
           </button>
         </div>
       </div>
