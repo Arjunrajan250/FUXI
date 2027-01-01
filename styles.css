@@ -3,6 +3,12 @@
    ========================================================================== */
 
 /* Handmade Kasavu / Cotton Paper Texture */
+html,
+body {
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
 body {
   background-color: #FAF7F0;
   background-image:
