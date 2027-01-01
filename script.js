@@ -373,6 +373,8 @@ function initFloatingBar() {
   const iconEl = document.getElementById('audio-icon');
   const labelEl = document.getElementById('audio-label');
   const whatsappLink = document.getElementById('whatsapp-share');
+  const curtain = document.getElementById('welcome-curtain');
+  const openBtn = document.getElementById('open-invitation-btn');
 
   // Pre-fill WhatsApp share link with invitation message + live URL
   if (whatsappLink) {
@@ -435,12 +437,29 @@ function initFloatingBar() {
     document.removeEventListener('keydown', onFirstGesture);
   }
 
-  // Attempt immediate playback on load, and fall back to first interaction
+  // Attempt immediate playback on load, and unlock via Welcome Curtain or first interaction
   tryStartAudio();
   document.addEventListener('pointerdown', onFirstGesture, { passive: true });
   document.addEventListener('touchstart', onFirstGesture, { passive: true });
   document.addEventListener('click', onFirstGesture);
   document.addEventListener('keydown', onFirstGesture);
+
+  function dismissCurtainAndPlay() {
+    userManuallyMuted = false;
+    tryStartAudio();
+    if (curtain) {
+      curtain.classList.add('opacity-0', 'pointer-events-none');
+      setTimeout(() => {
+        curtain.classList.add('hidden');
+      }, 700);
+    }
+  }
+
+  curtain?.addEventListener('click', dismissCurtainAndPlay);
+  openBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    dismissCurtainAndPlay();
+  });
 
   toggleBtn.addEventListener('click', () => {
     if (audioEl.paused) {

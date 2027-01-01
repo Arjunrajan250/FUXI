@@ -61,6 +61,60 @@
 <body class="text-kasavu-ink font-sans antialiased selection:bg-kasavu-gold/20 selection:text-kasavu-green overflow-x-hidden">
 
   <!-- =====================================================================
+       WELCOME ENVELOPE CURTAIN (UNLOCKS MUSIC ON FIRST TAP)
+       ===================================================================== -->
+  <div
+    id="welcome-curtain"
+    class="fixed inset-0 z-50 flex items-center justify-center p-5 bg-kasavu-ivory/98 backdrop-blur-md transition-opacity duration-700 cursor-pointer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Open Wedding Invitation"
+  >
+    <div class="heritage-card max-w-sm w-full rounded-3xl p-8 sm:p-10 text-center">
+      <div class="flex justify-center mb-3">
+        <svg class="w-9 h-12 text-kasavu-gold" viewBox="0 0 64 88" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path class="nilavilakku-flame" d="M32 5 C36 11, 36.5 16, 32 20 C27.5 16, 28 11, 32 5 Z" fill="#C59B27" fill-opacity="0.35" />
+          <path d="M32 20 L32 26" />
+          <circle cx="32" cy="28" r="2" />
+          <path d="M17 34 Q32 43 47 34" />
+          <path d="M17 34 Q22 31 32 31 Q42 31 47 34" />
+          <path d="M32 39 L32 69" />
+          <ellipse cx="32" cy="49" rx="4.2" ry="1.8" />
+          <ellipse cx="32" cy="59" rx="3.4" ry="1.5" />
+          <path d="M21 69 Q32 65 43 69" />
+          <path d="M16 76 Q32 72 48 76" />
+          <line x1="14" y1="80" x2="50" y2="80" />
+        </svg>
+      </div>
+
+      <p class="font-malayalam text-base gold-foil-text font-medium">ശുഭവിവാഹം</p>
+      <p class="text-[10px] uppercase tracking-[0.28em] text-kasavu-slate mt-1">
+        You Are Cordially Invited
+      </p>
+
+      <h2 class="font-serif text-4xl text-kasavu-ink mt-4 leading-tight">
+        Aishwarya <span class="italic gold-foil-text font-normal">&amp;</span> Rebu
+      </h2>
+      <p class="text-xs tracking-[0.2em] uppercase text-kasavu-green font-medium mt-2">
+        March 22, 2027 &bull; Kerala
+      </p>
+
+      <button
+        id="open-invitation-btn"
+        type="button"
+        class="btn-kasavu-primary mt-7 w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full text-xs font-medium tracking-[0.18em] uppercase cursor-pointer"
+      >
+        <svg class="w-4 h-4 text-kasavu-gold-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M9 18V5l12-2v13" />
+          <circle cx="6" cy="18" r="3" />
+          <circle cx="18" cy="16" r="3" />
+        </svg>
+        <span>Open Invitation</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- =====================================================================
        AUTHENTIC WOVEN KASAVU TOP BORDER
        ===================================================================== -->
   <div class="kasavu-top-border w-full" aria-hidden="true"></div>
